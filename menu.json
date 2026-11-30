@@ -6,7 +6,7 @@
     {
       "icon": "list",
       "label": "Todos os Canais",
-      "data": "m3u:https://espaso.github.io/tv/meus_canais.m3u"
+      "data": "m3u:https://espaso.github.io/msx/meus_canais.m3u"
     },
     {
       "type": "separator",
@@ -15,7 +15,7 @@
     {
       "icon": "star",
       "label": "Favoritos",
-      "data": "m3u:https://github.io"
+      "data": "m3u:https://espaso.github.io"
     },
     {
       "icon": "tv",
