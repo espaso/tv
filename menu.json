@@ -1,0 +1,105 @@
+{
+  "headline": "Meus Canais",
+  "background": "https://benzac.de",
+  "theme": "dark",
+  "menu": [
+    {
+      "icon": "list",
+      "label": "Todos os Canais",
+      "data": "m3u:https://espaso.github.io/tv/meus_canais.m3u"
+    },
+    {
+      "type": "separator",
+      "label": "CATEGORIAS"
+    },
+    {
+      "icon": "star",
+      "label": "Favoritos",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "tv",
+      "label": "Principais",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "movie",
+      "label": "Filmes e Séries",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "local-movies",
+      "label": "HBO",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "theaters",
+      "label": "Telecine",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "sports-soccer",
+      "label": "Esportes",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "emoji-events",
+      "label": "Premiere FC",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "live-tv",
+      "label": "PPV Esportes",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "child-care",
+      "label": "Infantil",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "public",
+      "label": "Documentários",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "article",
+      "label": "Notícias",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "dashboard",
+      "label": "Variedades",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "4k",
+      "label": "Canais 4K",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "type": "separator",
+      "label": "CANAIS ABERTOS"
+    },
+    {
+      "icon": "live-tv",
+      "label": "Globo Capitais",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "live-tv",
+      "label": "Record",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "live-tv",
+      "label": "SBT",
+      "data": "m3u:https://github.io"
+    },
+    {
+      "icon": "live-tv",
+      "label": "Band",
+      "data": "m3u:https://github.io"
+    }
+  ]
+}
